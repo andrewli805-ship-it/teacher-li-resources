@@ -1,0 +1,742 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "dim": "EI",
+      "zh": "週末空下來，你較想？",
+      "en": "When you have a free weekend, you would rather:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "E",
+          "zh": "約人吃飯、外出或參加聚會",
+          "en": "Meet people for a meal, outing or gathering"
+        },
+        {
+          "key": "B",
+          "pole": "I",
+          "zh": "留在家裡自己安排，少一點社交",
+          "en": "Stay in and do things on your own, with less social time"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "dim": "EI",
+      "zh": "小組或部門開會時，你較常？",
+      "en": "In a team or department meeting, you more often:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "I",
+          "zh": "先聽完、想清楚再開口",
+          "en": "Listen first and speak after you have thought it through"
+        },
+        {
+          "key": "B",
+          "pole": "E",
+          "zh": "邊說邊整理想法，也常帶動討論",
+          "en": "Think out loud and often get the discussion going"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "dim": "EI",
+      "zh": "在宴會或家庭聚會認識新面孔，你覺得？",
+      "en": "Meeting new people at a party or family gathering, you:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "E",
+          "zh": "可以自然打開話題",
+          "en": "Find it fairly easy to start a conversation"
+        },
+        {
+          "key": "B",
+          "pole": "I",
+          "zh": "要熱絡一會兒才自在",
+          "en": "Need a little time to warm up and feel at ease"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "dim": "EI",
+      "zh": "連續見客或開完長會後，你較想？",
+      "en": "After a stretch of meetings or seeing many people, you would rather:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "I",
+          "zh": "一個人靜一靜才恢復",
+          "en": "Be alone for a while to recharge"
+        },
+        {
+          "key": "B",
+          "pole": "E",
+          "zh": "再跟熟人聊幾句、一起放鬆",
+          "en": "Unwind by chatting with people you know"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "dim": "EI",
+      "zh": "被請到較多人面前簡報或致辭，你通常？",
+      "en": "When asked to speak or present in front of a group, you usually:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "E",
+          "zh": "雖會準備，但不太抗拒，有時還期待",
+          "en": "Prepare, but you are not put off — sometimes you even look forward to it"
+        },
+        {
+          "key": "B",
+          "pole": "I",
+          "zh": "會明顯緊張，寧願先寫稿或改用書面",
+          "en": "Feel tense and would rather write it down first or send it in writing"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "dim": "EI",
+      "zh": "群組訊息一個接一個時，你？",
+      "en": "When group messages keep arriving, you:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "I",
+          "zh": "想先放下手機，稍後再回",
+          "en": "Want to put the phone down and reply later"
+        },
+        {
+          "key": "B",
+          "pole": "E",
+          "zh": "很想盡快回，以免斷了聯繫",
+          "en": "Want to reply soon so the conversation does not drop"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "dim": "EI",
+      "zh": "安排旅行時，你較喜歡？",
+      "en": "When planning a trip, you prefer:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "E",
+          "zh": "日程豐富，也想見見當地人或同行旅伴",
+          "en": "A fuller schedule, and meeting locals or fellow travellers"
+        },
+        {
+          "key": "B",
+          "pole": "I",
+          "zh": "行程留白多一些，好有自己的時間",
+          "en": "More unplanned time to yourself"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "dim": "EI",
+      "zh": "熟人聚會裡，別人較會覺得你是？",
+      "en": "At a gathering of people you know, others would more likely say you are:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "I",
+          "zh": "聽得多、觀察得多的那位",
+          "en": "The one who listens and watches"
+        },
+        {
+          "key": "B",
+          "pole": "E",
+          "zh": "話較多、常帶氣氛的那位",
+          "en": "The one who talks more and keeps things going"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "dim": "SN",
+      "zh": "學一項新工具或新流程時，你較靠？",
+      "en": "When learning a new tool or process, you rely more on:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "S",
+          "zh": "具體步驟、示範和實作",
+          "en": "Concrete steps, demonstrations and practice"
+        },
+        {
+          "key": "B",
+          "pole": "N",
+          "zh": "先掌握整體用意，再想像還能怎麼用",
+          "en": "The overall purpose, then ideas about other uses"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "dim": "SN",
+      "zh": "聽別人講述一件事，你較注意？",
+      "en": "When someone tells you what happened, you notice more:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "N",
+          "zh": "背後含意、以後可能怎樣發展",
+          "en": "What it might mean, and how things could develop"
+        },
+        {
+          "key": "B",
+          "pole": "S",
+          "zh": "實際經過、誰做了什麼、細節是否清楚",
+          "en": "The actual sequence, who did what, and whether the details are clear"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "dim": "SN",
+      "zh": "接到一個新專案，你第一步較常？",
+      "en": "When you take on a new project, your first step is more often:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "S",
+          "zh": "整理已知資料、列出可做的事項",
+          "en": "Gather what you already know and list practical next steps"
+        },
+        {
+          "key": "B",
+          "pole": "N",
+          "zh": "先想各種可能方向和點子",
+          "en": "Explore possible directions and ideas"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "dim": "SN",
+      "zh": "上司或客戶交代任務，你較想先要？",
+      "en": "When a manager or client gives you a task, you would rather know first:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "N",
+          "zh": "明白目的和為什麼要做",
+          "en": "The purpose and why it matters"
+        },
+        {
+          "key": "B",
+          "pole": "S",
+          "zh": "清楚格式、期限和驗收標準",
+          "en": "The format, deadline and what “done” looks like"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "dim": "SN",
+      "zh": "說到「做得好」，你較先想到？",
+      "en": "When you think of “doing a good job”, you first picture:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "S",
+          "zh": "可量度的成果、期限內完成",
+          "en": "Measurable results, finished on time"
+        },
+        {
+          "key": "B",
+          "pole": "N",
+          "zh": "是否有意義、對未來有沒有幫助",
+          "en": "Whether it is meaningful and useful for the future"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "dim": "SN",
+      "zh": "處理新資料時，你較先看？",
+      "en": "When working with new information, you first look at:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "N",
+          "zh": "整體趨勢和可能性",
+          "en": "Overall trends and possibilities"
+        },
+        {
+          "key": "B",
+          "pole": "S",
+          "zh": "具體數字和例子",
+          "en": "Specific numbers and examples"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "dim": "SN",
+      "zh": "處理實務問題（維修、帳單、行程衝突）時，你較？",
+      "en": "When dealing with a practical problem (a repair, a bill, a schedule clash), you tend to:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "S",
+          "zh": "按已驗證的步驟或慣例做",
+          "en": "Follow proven steps or what usually works"
+        },
+        {
+          "key": "B",
+          "pole": "N",
+          "zh": "願意試不同做法，看有沒有更好的辦法",
+          "en": "Try different approaches to see if there is a better way"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "dim": "SN",
+      "zh": "飯後閒聊，你較常聊？",
+      "en": "In casual conversation, you more often talk about:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "N",
+          "zh": "想法、將來的計劃、假設性的問題",
+          "en": "Ideas, future plans or “what if” questions"
+        },
+        {
+          "key": "B",
+          "pole": "S",
+          "zh": "最近發生的事、實用的資訊",
+          "en": "Recent events and practical information"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "dim": "TF",
+      "zh": "親友煩惱時，你第一反應？",
+      "en": "When a family member or friend is upset, your first move is to:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "T",
+          "zh": "幫對方理清原因、商量做法",
+          "en": "Help sort out the cause and talk through options"
+        },
+        {
+          "key": "B",
+          "pole": "F",
+          "zh": "先陪伴、顧及對方的感受",
+          "en": "Stay with them and acknowledge how they feel"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "dim": "TF",
+      "zh": "工作評核或家庭分工，你覺得較重要？",
+      "en": "In a work review or when dividing family tasks, you care more that:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "F",
+          "zh": "大家有沒有被公平對待、感受如何",
+          "en": "People are treated fairly and feel considered"
+        },
+        {
+          "key": "B",
+          "pole": "T",
+          "zh": "標準清不清楚、結果準不準",
+          "en": "The criteria are clear and the outcome is accurate"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "dim": "TF",
+      "zh": "意見不合時，你較？",
+      "en": "When you disagree, you more often:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "T",
+          "zh": "直接把道理和事實講清楚",
+          "en": "Put the reasons and facts plainly"
+        },
+        {
+          "key": "B",
+          "pole": "F",
+          "zh": "先顧關係，找雙方較容易接受的說法",
+          "en": "Protect the relationship and find wording both sides can accept"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "dim": "TF",
+      "zh": "選團隊負責人，你較看重？",
+      "en": "When choosing someone to lead a team, you value more:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "F",
+          "zh": "懂體諒、能照顧氣氛",
+          "en": "Someone who is considerate and looks after the mood"
+        },
+        {
+          "key": "B",
+          "pole": "T",
+          "zh": "決斷快、能把事情做完",
+          "en": "Someone who decides quickly and gets things finished"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "dim": "TF",
+      "zh": "看到職場或社會上的爭議，你先想？",
+      "en": "When you hear about a dispute at work or in public, you first think about:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "T",
+          "zh": "事實和邏輯站在哪一邊",
+          "en": "Which side the facts and logic support"
+        },
+        {
+          "key": "B",
+          "pole": "F",
+          "zh": "相關的人受什麼影響、心情如何",
+          "en": "How the people involved are affected and how they feel"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "dim": "TF",
+      "zh": "自己做錯事時，你較？",
+      "en": "When you have made a mistake, you care more about:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "F",
+          "zh": "在意有沒有傷到人",
+          "en": "Whether you have hurt someone"
+        },
+        {
+          "key": "B",
+          "pole": "T",
+          "zh": "在意哪一步判斷錯了",
+          "en": "Where your judgement went wrong"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "dim": "TF",
+      "zh": "討論重要決定時，你覺得說服力主要來自？",
+      "en": "In an important discussion, you think persuasion comes mainly from:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "T",
+          "zh": "論點清楚、依據充足",
+          "en": "Clear arguments and sound evidence"
+        },
+        {
+          "key": "B",
+          "pole": "F",
+          "zh": "能顧及不同立場、讓人心裡過得去",
+          "en": "Considering different sides and helping people feel the decision is fair"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "dim": "TF",
+      "zh": "送禮或表達心意，你較選？",
+      "en": "When giving a gift or a gesture of thanks, you lean toward:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "F",
+          "zh": "對方會感動的心意",
+          "en": "Something that will touch the person"
+        },
+        {
+          "key": "B",
+          "pole": "T",
+          "zh": "實用、對方真的用得著",
+          "en": "Something useful they will actually use"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "dim": "JP",
+      "zh": "重要截止日前一晚，你通常？",
+      "en": "The night before an important deadline, you have usually:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "J",
+          "zh": "早已做完，留時間檢查",
+          "en": "Finished early, with time left to check"
+        },
+        {
+          "key": "B",
+          "pole": "P",
+          "zh": "在期限前加把勁，仍然來得及",
+          "en": "A late push, but you still make it"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "dim": "JP",
+      "zh": "出門旅行或長週末，行李你？",
+      "en": "For a trip or a long weekend, you pack by:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "P",
+          "zh": "到時再看需要帶什麼",
+          "en": "Deciding what to bring when the time comes"
+        },
+        {
+          "key": "B",
+          "pole": "J",
+          "zh": "提前列清單、分類裝好",
+          "en": "Making a list in advance and packing in order"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "dim": "JP",
+      "zh": "週末你較喜歡？",
+      "en": "On a weekend, you prefer:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "J",
+          "zh": "先有個大致時間安排",
+          "en": "A rough plan for the day"
+        },
+        {
+          "key": "B",
+          "pole": "P",
+          "zh": "看當天心情再決定",
+          "en": "Deciding when the day comes"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "dim": "JP",
+      "zh": "家事或工作進度落後時，你？",
+      "en": "When housework or work falls behind, you:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "P",
+          "zh": "先彈性調整目標，見步行步",
+          "en": "Adjust the goal and take it step by step"
+        },
+        {
+          "key": "B",
+          "pole": "J",
+          "zh": "立刻重排期限和分工",
+          "en": "Replan the timeline and the division of tasks at once"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "dim": "JP",
+      "zh": "文件、帳單或家裡抽屜，你？",
+      "en": "Files, bills or household drawers:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "J",
+          "zh": "分類清楚才安心",
+          "en": "You feel better when they are clearly sorted"
+        },
+        {
+          "key": "B",
+          "pole": "P",
+          "zh": "有點亂，但自己找得到",
+          "en": "A little messy is fine, as long as you can find things"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "dim": "JP",
+      "zh": "計劃臨時被改，你覺得？",
+      "en": "When plans change at short notice, you feel:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "P",
+          "zh": "還好，有時反而更有趣",
+          "en": "That’s all right — it can even be more interesting"
+        },
+        {
+          "key": "B",
+          "pole": "J",
+          "zh": "有點煩，想盡量維持原定",
+          "en": "A bit annoyed; you would rather keep to what was agreed"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "dim": "JP",
+      "zh": "開始一件較大的家事或工作，你？",
+      "en": "When starting a large task at home or at work, you:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "J",
+          "zh": "先訂大綱和時程",
+          "en": "Outline the plan and the schedule first"
+        },
+        {
+          "key": "B",
+          "pole": "P",
+          "zh": "先做最有感覺的部分，邊做邊調",
+          "en": "Start with the part that interests you most, and adjust as you go"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "dim": "JP",
+      "zh": "熟人較常說你？",
+      "en": "People who know you more often describe you as:",
+      "options": [
+        {
+          "key": "A",
+          "pole": "P",
+          "zh": "隨興、彈性",
+          "en": "Easygoing and flexible"
+        },
+        {
+          "key": "B",
+          "pole": "J",
+          "zh": "守時、有條理",
+          "en": "Punctual and organised"
+        }
+      ]
+    }
+  ],
+  "blurbs": {
+    "INTJ": {
+      "name_zh": "策略家型",
+      "name_en": "Architect",
+      "zh": "你喜歡先想清楚再行動，工作上常能訂長遠方向。獨處時容易進入深度思考。對自己要求高，也欣賞講道理的夥伴。決策時記得問問身邊人的感受和現場限制，計劃會更容易落地。",
+      "en": "You like to think things through before acting, and you often set a long view at work. Time alone helps you think deeply. You hold yourself to a high standard and value partners who reason clearly. When you decide, check how others feel and what the situation actually allows, so plans can land."
+    },
+    "INTP": {
+      "name_zh": "邏輯學家型",
+      "name_en": "Logician",
+      "zh": "你好奇「為什麼」，愛拆解問題、找新解釋。討論概念或改進方法時特別有勁。有時會想得太深而遲遲不動手——把想法先做成一個小試驗，家人和同事會更容易跟上。",
+      "en": "You are curious about why things work and enjoy taking problems apart. Talking through ideas or better methods energises you. You can think so deeply that action slips — try one small experiment first, so family and colleagues can follow."
+    },
+    "ENTJ": {
+      "name_zh": "指揮官型",
+      "name_en": "Commander",
+      "zh": "你目標清楚，敢帶人把事情做成，擅長分工與決斷。在團隊裡常是推進進度的人。注意語氣別太硬，讓同事和家人也有發言空間，合作會更順。",
+      "en": "You are clear about goals and ready to lead people to get things done. You divide work well and decide with confidence. Watch your tone, and leave room for colleagues and family to speak; cooperation will go more smoothly."
+    },
+    "ENTP": {
+      "name_zh": "辯論家型",
+      "name_en": "Debater",
+      "zh": "你點子多、反應快，喜歡挑戰既有做法。開會時常能打開新角度。完成比靈感更重要：選一個方向做到底，工作成果和家中承諾都會更穩。",
+      "en": "You have many ideas, think quickly, and like to question the usual way. In meetings you often open a new angle. Finishing matters more than the spark: pick one direction and see it through, at work and at home."
+    },
+    "INFJ": {
+      "name_zh": "提倡者型",
+      "name_en": "Advocate",
+      "zh": "你在意事情的意義和他人的處境，常默默觀察氣氛。理想感強，願意為信念堅持。工作與家庭都容易操心，別忘給自己留休息，小事也可以慢慢來。",
+      "en": "You care about meaning and how others are doing, and you often read the mood quietly. Your ideals run deep, and you will stand by them. Work and family can both draw you in — leave yourself some rest; small things can wait."
+    },
+    "INFP": {
+      "name_zh": "調停者型",
+      "name_en": "Mediator",
+      "zh": "你看重真誠與個人價值，創意和同理心是你的強項。容易為親友著想。把想法寫下來或做成具體一步，會比只放在心裡更有力量。",
+      "en": "You value sincerity and your own principles; creativity and empathy are strengths. You often think of family and friends first. Writing an idea down or taking one concrete step gives it more force than keeping it inside."
+    },
+    "ENFJ": {
+      "name_zh": "主人公型",
+      "name_en": "Protagonist",
+      "zh": "你擅長鼓勵別人、把一群人聚在一起。常主動幫忙，也注意誰被冷落。記得界線：先照顧好自己的時間和精力，才能長久支持家人與同事。",
+      "en": "You are good at encouraging people and bringing a group together. You often offer help and notice who is left out. Keep a boundary: look after your own time and energy, so you can keep supporting family and colleagues."
+    },
+    "ENFP": {
+      "name_zh": "競選者型",
+      "name_en": "Campaigner",
+      "zh": "你熱情、好奇，跟人連結很快。新計劃和新朋友都容易點亮你。把興奮分成可完成的小步驟，工作與家事就不容易半途而廢。",
+      "en": "You are warm and curious, and you connect with people quickly. New plans and new friends light you up. Break the excitement into small steps you can finish, so work and home tasks are less likely to trail off."
+    },
+    "ISTJ": {
+      "name_zh": "物流師型",
+      "name_en": "Logistician",
+      "zh": "你可靠、重承諾，喜歡清楚規則和步驟。按時把事情做好是你的招牌。遇到突變時，允許自己彈性一下，與家人溝通也會輕鬆一些。",
+      "en": "You are reliable and keep your word, and you like clear rules and steps. Getting things done on time is your hallmark. When something sudden happens, allow a little flexibility — talking it through with family will also feel easier."
+    },
+    "ISFJ": {
+      "name_zh": "守衛者型",
+      "name_en": "Defender",
+      "zh": "你細心、願意照顧人，常記得別人的小需要。在家和職場都默默付出很多。適時說出自己的需要，不必總把位置讓給別人。",
+      "en": "You are careful and ready to look after people, and you remember small needs. You give a lot at home and at work, often quietly. Say what you need in time; you do not always have to step aside."
+    },
+    "ESTJ": {
+      "name_zh": "總經理型",
+      "name_en": "Executive",
+      "zh": "你講求效率和秩序，能帶團隊快速前進。適合協調分工、盯緊期限。做決定時加一句「大家覺得怎樣？」，同事和家人會更願意跟上。",
+      "en": "You care about efficiency and order, and you can move a team forward quickly. You are well placed to coordinate tasks and keep deadlines. When you decide, add “What do you think?” — colleagues and family will more willingly follow."
+    },
+    "ESFJ": {
+      "name_zh": "執政官型",
+      "name_en": "Consul",
+      "zh": "你重和諧、愛張羅，常是氣氛的潤滑劑。親友或同事遇事會想到你。意見不合時，事實與感受可以一起談，不必只為維持和好而忍著。",
+      "en": "You value harmony, like to organise, and often smooth the atmosphere. Family, friends or colleagues think of you when something comes up. When you disagree, facts and feelings can be talked about together; you need not stay quiet just to keep the peace."
+    },
+    "ISTP": {
+      "name_zh": "鑑賞家型",
+      "name_en": "Virtuoso",
+      "zh": "你務實、動手強，遇狀況能冷靜拆解。喜歡自己摸索工具和方法。跟家人或同事說明時多講兩句過程，別人會更懂你在做什麼。",
+      "en": "You are practical and good with your hands, and you stay calm when breaking a problem down. You like to work out tools and methods yourself. When you explain to family or colleagues, add a little of the process so they can see what you are doing."
+    },
+    "ISFP": {
+      "name_zh": "探險家型",
+      "name_en": "Adventurer",
+      "zh": "你溫和、重體驗與美感，較享受當下。用行動或作品表達自己，往往比長篇大論更自然。小小的計劃能幫你把想做的事真正留下來。",
+      "en": "You are gentle, you care about experience and aesthetics, and you live in the moment. Actions or making something often express you better than a long speech. A small plan helps you keep hold of what you want to do."
+    },
+    "ESTP": {
+      "name_zh": "事業家型",
+      "name_en": "Entrepreneur",
+      "zh": "你行動快，愛在現場解決問題，臨場反應好。喜歡親身試過才下結論。重要承諾先看清風險和規則，衝勁加上一點準備，會更讓人放心。",
+      "en": "You move quickly, like to solve things on the spot, and react well in the moment. You prefer to try something yourself before deciding. For important commitments, check the risks and the rules first — energy plus a little preparation puts people at ease."
+    },
+    "ESFP": {
+      "name_zh": "娛樂家型",
+      "name_en": "Entertainer",
+      "zh": "你活潑、帶動氣氛，讓周圍更容易輕鬆下來。與人合作或把例行工作變得有趣時，你特別有勁。重要期限先標在日曆上，玩得開心也能守住責任。",
+      "en": "You are lively, you lift the mood, and people around you relax more easily. You have most energy when working with others or making routine tasks more enjoyable. Put important deadlines on the calendar first, so you can enjoy yourself and still keep your word."
+    }
+  }
+}

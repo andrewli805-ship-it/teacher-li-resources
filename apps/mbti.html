@@ -46,7 +46,7 @@
 <div class="page-hero">
   <div class="page-hero-inner">
     <h1 data-i18n="page.app.mbti">MBTI 十六型人格測驗</h1>
-    <p data-i18n="page.lead.mbti">三十二題課堂小測驗，看看自己較接近哪一種人格類型。</p>
+    <p data-i18n="page.lead.mbti">三十二題小測驗，可選學生版或成人版，看看自己較接近哪一種人格類型。</p>
   </div>
 </div>
 <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -57,12 +57,34 @@
 <main class="main">
   <div class="content-panel">
     <div class="mbti">
-      <section id="mbti-intro" class="mbti-screen">
-        <h2 data-i18n="mbti.intro.title">MBTI 十六型人格測驗</h2>
-        <p data-i18n="mbti.intro.body">這份小測驗共 32 題，大約需要 5 至 8 分鐘。每題有兩個選擇，請選比較像你平常做法的一個。</p>
-        <p class="mbti-disclaimer" data-i18n="mbti.disclaimer">這是輕鬆的課堂小測驗，用來認識自己的做事和相處風格，並不是臨床診斷。</p>
+      <section id="mbti-choose" class="mbti-screen">
+        <h2 id="mbti-choose-title" tabindex="-1" data-i18n="mbti.choose.title">MBTI 十六型人格測驗</h2>
+        <p data-i18n="mbti.choose.body">請先選擇一套題目。兩套都是 32 題、同一套十六型計分，情境不同。</p>
+        <div class="mbti-options" role="group" aria-labelledby="mbti-choose-title">
+          <button type="button" class="mbti-option" id="mbti-pick-student">
+            <span class="mbti-option-text">
+              <span class="mbti-choose-label" data-i18n="mbti.choose.student">學生版</span>
+              <span class="mbti-choose-sub" data-i18n="mbti.choose.student.sub">校園與課堂情境</span>
+            </span>
+          </button>
+          <button type="button" class="mbti-option" id="mbti-pick-adult">
+            <span class="mbti-option-text">
+              <span class="mbti-choose-label" data-i18n="mbti.choose.adult">成人版</span>
+              <span class="mbti-choose-sub" data-i18n="mbti.choose.adult.sub">工作、家庭與人際情境</span>
+            </span>
+          </button>
+        </div>
+        <p class="mbti-disclaimer" data-i18n="mbti.disclaimer.neutral">結果僅供參考，方便認識自己，並非臨床診斷或心理評估。</p>
+      </section>
+
+      <section id="mbti-intro" class="mbti-screen" hidden>
+        <h2 id="mbti-intro-title" data-i18n="mbti.intro.title">MBTI 十六型人格測驗</h2>
+        <p class="mbti-version-tag" id="mbti-version-tag" data-i18n="mbti.intro.title.studentTag">學生版</p>
+        <p id="mbti-intro-body" data-i18n="mbti.intro.body">這份小測驗共 32 題，大約需要 5 至 8 分鐘。每題有兩個選擇，請選比較像你平常做法的一個。</p>
+        <p class="mbti-disclaimer" id="mbti-intro-disclaimer" data-i18n="mbti.disclaimer">這是輕鬆的課堂小測驗，用來認識自己的做事和相處風格，並不是臨床診斷。</p>
         <div class="mbti-actions">
           <button type="button" class="btn-enter" id="mbti-start" data-i18n="mbti.start">開始測驗</button>
+          <button type="button" class="btn-ghost" id="mbti-switch-intro" data-i18n="mbti.switchVersion">改選版本</button>
         </div>
       </section>
 
@@ -84,6 +106,7 @@
         <div class="mbti-actions">
           <button type="button" class="btn-ghost" id="mbti-prev" data-i18n="mbti.prev">上一題</button>
           <button type="button" class="btn-enter" id="mbti-next" disabled>下一題</button>
+          <button type="button" class="btn-ghost" id="mbti-switch-quiz" data-i18n="mbti.switchVersion">改選版本</button>
         </div>
       </section>
 
@@ -93,9 +116,10 @@
         <h2 class="mbti-type-name" id="mbti-name"></h2>
         <ul class="mbti-chips" id="mbti-chips"></ul>
         <p class="mbti-blurb" id="mbti-blurb"></p>
-        <p class="mbti-disclaimer" data-i18n="mbti.disclaimer">這是輕鬆的課堂小測驗，用來認識自己的做事和相處風格，並不是臨床診斷。</p>
+        <p class="mbti-disclaimer" id="mbti-result-disclaimer" data-i18n="mbti.disclaimer">這是輕鬆的課堂小測驗，用來認識自己的做事和相處風格，並不是臨床診斷。</p>
         <div class="mbti-actions">
           <button type="button" class="btn-enter" id="mbti-retake" data-i18n="mbti.retake">再測一次</button>
+          <button type="button" class="btn-ghost" id="mbti-switch-result" data-i18n="mbti.switchVersion">改選版本</button>
           <a class="btn-ghost" href="index.html" data-i18n="mbti.backApps">返回程式區</a>
         </div>
       </section>
