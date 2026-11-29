@@ -786,11 +786,9 @@
 
   function cylinderNets(model) {
     var r = model.r, h = model.h, w = model.w;
-    // The circumference 2πr is longer than 4r, so both bases fit on one
-    // long edge with a gap and do not touch.
-    var spare = w - 4 * r;
-    var gap = Math.max(0.4, Math.min(r * 0.45, spare * 0.28));
-    var sep = 2 * r + gap;
+    // The two long edges are the two different rims. One circle sits on each.
+    // Both circles on the same long edge join one rim, so that layout is not a net.
+    // Sliding a circle along its edge, or moving the seam, is the same net.
     function onRim(no, edgeY, outward, cx) {
       return {
         no: no,
@@ -800,26 +798,22 @@
         outward: outward,
       };
     }
-    function base(side) {
-      var rect = [
-        { x: -w / 2, y: -h / 2 },
-        { x: w / 2, y: -h / 2 },
-        { x: w / 2, y: h / 2 },
-        { x: -w / 2, y: h / 2 },
-      ];
-      var circles = side === "A"
-        ? [onRim(2, h / 2, 1, -sep / 2), onRim(3, h / 2, 1, sep / 2)]
-        : [onRim(2, h / 2, 1, 0), onRim(3, -h / 2, -1, 0)];
-      return { rect: rect, circles: circles, side: side };
-    }
-    return [base("A"), base("B")].map(function (spec) {
-      return {
-        id: "cyl-" + spec.side,
-        treeKey: "cyl-" + spec.side,
-        rawKey: "cyl-" + spec.side,
-        round: spec,
-      };
-    });
+    var rect = [
+      { x: -w / 2, y: -h / 2 },
+      { x: w / 2, y: -h / 2 },
+      { x: w / 2, y: h / 2 },
+      { x: -w / 2, y: h / 2 },
+    ];
+    return [{
+      id: "cyl-B",
+      treeKey: "cyl-B",
+      rawKey: "cyl-B",
+      round: {
+        rect: rect,
+        circles: [onRim(2, h / 2, 1, 0), onRim(3, -h / 2, -1, 0)],
+        side: "B",
+      },
+    }];
   }
 
   function coneNets(model) {
@@ -1224,6 +1218,19 @@
     return -1;
   }
 
+  // A saved tree key wins. A numeric index is used only when it still exists.
+  // An old cylinder index of 1 (the former second net) or a removed cyl-A key
+  // therefore lands on the single remaining net.
+  function resolveNetIndex(nets, saved) {
+    var count = nets && nets.length ? nets.length : 0;
+    if (!count) return 0;
+    var idx = -1;
+    if (saved && saved.treeKey) idx = findNetIndex(nets, saved.treeKey);
+    if (idx < 0 && saved && isFinite(saved.net)) idx = saved.net;
+    if (!(idx >= 0 && idx < count)) return 0;
+    return idx;
+  }
+
   function locateNet(model, nets, edgeIdxs) {
     if (!model || !nets || !nets.length || !edgeIdxs) return -1;
     if (model.kind !== "poly") return -1;
@@ -1272,6 +1279,7 @@
     centroid3: centroid3,
     hintKey: hintKey,
     findNetIndex: findNetIndex,
+    resolveNetIndex: resolveNetIndex,
     locateNet: locateNet,
     icons: icons,
     nearlyEqual: nearly,
