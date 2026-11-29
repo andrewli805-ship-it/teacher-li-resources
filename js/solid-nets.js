@@ -96,8 +96,7 @@
     model = D.build(state.id, state.params);
     nets = model ? D.netsFor(model) : [];
     if (!nets.length) nets = [];
-    if (state.netIndex >= nets.length) state.netIndex = 0;
-    if (state.netIndex < 0) state.netIndex = 0;
+    state.netIndex = D.resolveNetIndex(nets, { net: state.netIndex });
   }
 
   function boot() {
@@ -122,9 +121,8 @@
       rebuild();
       var idx = -1;
       if (prefs.edgeIdxs && model && model.kind === "poly") idx = D.locateNet(model, nets, prefs.edgeIdxs);
-      if (idx < 0 && prefs.treeKey) idx = D.findNetIndex(nets, prefs.treeKey);
-      if (idx < 0 && isFinite(prefs.net)) idx = prefs.net;
-      state.netIndex = idx >= 0 && idx < nets.length ? idx : 0;
+      if (idx < 0) idx = D.resolveNetIndex(nets, prefs);
+      state.netIndex = idx;
     } else {
       state.id = "cube";
       state.params = D.defaultParams("cube");
