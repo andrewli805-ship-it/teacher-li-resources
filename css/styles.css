@@ -1636,6 +1636,43 @@ body.portal-gate #portal-loading[hidden],
   line-height: 1.7;
 }
 
+button.mbti-option {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  font-weight: 600;
+}
+
+.mbti .mbti-choose-label {
+  display: block;
+  font-weight: 800;
+}
+
+.mbti .mbti-choose-sub {
+  display: block;
+  margin-top: 0.15rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--gray-500);
+}
+
+.mbti .mbti-version-tag {
+  display: inline-block;
+  margin: -0.35rem 0 0.85rem;
+  padding: 0.15rem 0.65rem;
+  border-radius: 999px;
+  background: var(--gray-100);
+  border: 1px solid var(--gray-200);
+  color: var(--navy);
+  font-size: 0.85rem;
+  font-weight: 800;
+  line-height: 1.6;
+}
+
+.mbti .mbti-version-tag[hidden] {
+  display: none;
+}
+
 @media (max-width: 860px) {
   .mbti-actions {
     flex-direction: column;
