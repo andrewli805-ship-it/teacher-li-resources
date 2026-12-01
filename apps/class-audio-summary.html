@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>課堂錄音摘要 · 李順華老師資源分享網頁</title>
+  <meta name="description" content="李順華老師資源分享網頁 — ICT · DT · Science · Maths" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body class="cas-page" data-nav="apps">
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <span class="brand-cn" data-i18n="brand.cn">李順華老師資源分享網頁</span>
+      <span class="brand-en" data-i18n="brand.en">Teacher Li Shun Wah Resources</span>
+    </a>
+    <div class="header-right">
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html" data-nav-id="home" data-i18n="nav.home">首頁 Home</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
+        <a href="../homework/index.html" data-nav-id="homework" data-i18n="nav.homework">交功課 Homework</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
+        <a href="../gallery/index.html" data-nav-id="gallery" data-i18n="nav.gallery">展覽館 Exhibition</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
+        <a href="../resources/index.html" data-nav-id="resources" data-i18n="nav.resources">資源分享 Resources</a>
+        <span class="nav-sep" aria-hidden="true">|</span>
+        <a href="../apps/index.html" data-nav-id="apps" data-i18n="nav.apps">有用程式 Apps</a>
+      </nav>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="zh" aria-pressed="true" data-i18n="lang.zh">中文</button>
+        <button type="button" data-lang="en" aria-pressed="false" data-i18n="lang.en">EN</button>
+      </div>
+      <div class="site-auth" data-portal="../homework/portal.html">
+        <div class="site-auth-guest">
+          <a class="btn-login" href="../homework/portal.html" data-i18n="auth.login">登入 Login</a>
+        </div>
+        <div class="site-auth-user" hidden>
+          <span class="site-auth-name"></span>
+          <button type="button" class="btn-logout" data-i18n="auth.logout">登出</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="page-hero-inner">
+    <h1 data-i18n="page.app.classAudioSummary">課堂錄音摘要</h1>
+    <p data-i18n="page.lead.classAudioSummary">在瀏覽器錄音或上載音檔，可選粵語、英語或普通話，整理成短摘要與思維導圖，並可向這份筆記提問。音檔與逐字稿不會在本站公開展示。</p>
+  </div>
+</div>
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href="../index.html" data-i18n="crumb.home">首頁</a> /
+  <a href="index.html" data-i18n="hub.apps.title">有用程式分享區</a> /
+  <span data-i18n="page.app.classAudioSummary">課堂錄音摘要</span>
+</nav>
+<main class="main">
+  <div class="content-panel">
+    <div class="cas" id="cas-root" data-state="setup">
+      <p class="cas-meta" id="cas-meta" hidden></p>
+
+      <section id="cas-setup" class="cas-screen">
+        <h2 id="cas-setup-title" tabindex="-1" data-i18n="cas.setup.title">開始整理</h2>
+        <p data-i18n="cas.setup.lead">請先選擇音檔語言和範本，再錄音或上載。整理結果只留在這個分頁，重新整理後會消失。</p>
+        <fieldset class="cas-field">
+          <legend id="cas-lang-legend" data-i18n="cas.lang.legend">音檔語言</legend>
+          <div class="cas-options" role="radiogroup" aria-labelledby="cas-lang-legend">
+            <button type="button" class="cas-option" id="cas-opt-yue" role="radio" aria-checked="false" data-value="yue">
+              <span class="cas-option-label" data-i18n="cas.lang.yue">粵語</span>
+              <span class="cas-option-sub" data-i18n="cas.lang.yue.sub">課堂或會議以粵語為主</span>
+            </button>
+            <button type="button" class="cas-option" id="cas-opt-en" role="radio" aria-checked="false" data-value="en">
+              <span class="cas-option-label" data-i18n="cas.lang.en">英語</span>
+              <span class="cas-option-sub" data-i18n="cas.lang.en.sub">課堂或會議以英語為主</span>
+            </button>
+            <button type="button" class="cas-option" id="cas-opt-zh" role="radio" aria-checked="false" data-value="zh">
+              <span class="cas-option-label" data-i18n="cas.lang.zh">普通話</span>
+              <span class="cas-option-sub" data-i18n="cas.lang.zh.sub">課堂或會議以普通話為主</span>
+            </button>
+          </div>
+        </fieldset>
+        <fieldset class="cas-field">
+          <legend id="cas-tpl-legend" data-i18n="cas.tpl.legend">範本</legend>
+          <div class="cas-options" role="radiogroup" aria-labelledby="cas-tpl-legend">
+            <button type="button" class="cas-option" id="cas-tpl-lesson" role="radio" aria-checked="false" data-value="lesson">
+              <span class="cas-option-label" data-i18n="cas.tpl.lesson">課堂摘要</span>
+              <span class="cas-option-sub" data-i18n="cas.tpl.lesson.sub">課題重點、解釋、練習或作業</span>
+            </button>
+            <button type="button" class="cas-option" id="cas-tpl-parents" role="radio" aria-checked="false" data-value="parents">
+              <span class="cas-option-label" data-i18n="cas.tpl.parents">家長會</span>
+              <span class="cas-option-sub" data-i18n="cas.tpl.parents.sub">學生情況、家長關注、協議或跟進</span>
+            </button>
+            <button type="button" class="cas-option" id="cas-tpl-staff" role="radio" aria-checked="false" data-value="staff">
+              <span class="cas-option-label" data-i18n="cas.tpl.staff">教師會議</span>
+              <span class="cas-option-sub" data-i18n="cas.tpl.staff.sub">決議、行動項目、待決事項</span>
+            </button>
+          </div>
+        </fieldset>
+        <p class="form-error" id="cas-setup-error" hidden role="alert"></p>
+        <div class="cas-actions">
+          <button type="button" class="btn-enter" id="cas-continue" disabled data-i18n="cas.continue">繼續</button>
+        </div>
+      </section>
+
+      <section id="cas-consent" class="cas-screen" hidden>
+        <h2 id="cas-consent-title" tabindex="-1" data-i18n="cas.consent.title">錄音與私隱</h2>
+        <div class="cas-consent">
+          <p data-i18n="cas.consent.intro">在開始錄音或上載音檔之前，請先確認下列事項：</p>
+          <ol>
+            <li data-i18n="cas.consent.p1">你已向相關學生或家長，或會議的出席者，說明將會錄音或使用這則音檔，並已取得所需同意。若涉及未成年學生，請依學校規定取得合適同意。</li>
+            <li data-i18n="cas.consent.p2">音檔和逐字稿可能包含個人資料，不宜公開。請不要把音檔、逐字稿或可辨識個人的摘要發到社交平台、群組或任何公開網頁。</li>
+            <li data-i18n="cas.consent.p3">本站不會在展覽館、交功課區或其他公開頁面展示你的音檔或逐字稿。</li>
+            <li data-i18n="cas.consent.p4">你按下「開始整理」之後，音檔會傳送到本站指定的處理服務，只用於產生這次的逐字稿、摘要、思維導圖，以及回答你對這份筆記的提問。處理完成後，伺服器端不會永久保存音檔。整理結果只留在這個瀏覽器分頁；重新整理或關閉分頁後便會消失。若你需要保留，請先複製或列印。</li>
+            <li data-i18n="cas.consent.p5">以上說明是使用提示，不是法律意見。是否可以錄音，仍須遵守學校規定與適用法例。</li>
+          </ol>
+        </div>
+        <label class="check-field cas-check">
+          <input type="checkbox" id="cas-consent-check" />
+          <span data-i18n="cas.consent.check">我已閱讀以上說明，並已取得所需同意。</span>
+        </label>
+        <p class="form-error" id="cas-consent-error" hidden role="alert"></p>
+        <div class="cas-actions">
+          <button type="button" class="btn-enter" id="cas-consent-go" disabled data-i18n="cas.consent.confirm">我已了解，繼續</button>
+          <button type="button" class="btn-ghost" id="cas-consent-back" data-i18n="cas.back">返回</button>
+        </div>
+      </section>
+
+      <section id="cas-capture" class="cas-screen" hidden>
+        <p class="cas-reminder" data-i18n="cas.capture.reminder">送出前請確認已取得相關同意。音檔不會在本站公開展示。</p>
+        <div class="cas-picks">
+          <label>
+            <span data-i18n="cas.lang.legend">音檔語言</span>
+            <select id="cas-capture-lang">
+              <option value="yue" data-i18n="cas.lang.yue">粵語</option>
+              <option value="en" data-i18n="cas.lang.en">英語</option>
+              <option value="zh" data-i18n="cas.lang.zh">普通話</option>
+            </select>
+          </label>
+          <label>
+            <span data-i18n="cas.tpl.legend">範本</span>
+            <select id="cas-capture-tpl">
+              <option value="lesson" data-i18n="cas.tpl.lesson">課堂摘要</option>
+              <option value="parents" data-i18n="cas.tpl.parents">家長會</option>
+              <option value="staff" data-i18n="cas.tpl.staff">教師會議</option>
+            </select>
+          </label>
+        </div>
+        <div class="cas-tabs" id="cas-tablist" role="tablist">
+          <button type="button" class="cas-tab" id="cas-tab-record" role="tab" aria-selected="true" aria-controls="cas-panel-record" data-i18n="cas.tab.record">錄音</button>
+          <button type="button" class="cas-tab" id="cas-tab-upload" role="tab" aria-selected="false" aria-controls="cas-panel-upload" data-i18n="cas.tab.upload">上載音檔</button>
+        </div>
+
+        <div id="cas-panel-record" role="tabpanel" aria-labelledby="cas-tab-record">
+          <h2 id="cas-record-title" tabindex="-1" data-i18n="cas.tab.record">錄音</h2>
+          <p class="form-error" id="cas-record-error" hidden role="alert"></p>
+          <p class="form-error" id="cas-rec-unsupported" hidden role="alert"></p>
+          <p class="cas-rec-status" id="cas-rec-live" hidden>
+            <span class="cas-rec-dot" aria-hidden="true"></span>
+            <span id="cas-rec-label" aria-live="polite"></span>
+          </p>
+          <p class="cas-timer" id="cas-timer">00:00</p>
+          <p class="cas-warn" id="cas-rec-warn" hidden aria-live="polite"></p>
+          <div class="cas-actions">
+            <button type="button" class="btn-enter" id="cas-rec-start" data-i18n="cas.record.start">開始錄音</button>
+            <button type="button" class="btn-ghost" id="cas-rec-pause" hidden data-i18n="cas.record.pause">暫停</button>
+            <button type="button" class="btn-ghost" id="cas-rec-resume" hidden data-i18n="cas.record.resume">繼續</button>
+            <button type="button" class="btn-enter" id="cas-rec-stop" hidden data-i18n="cas.record.stop">停止錄音</button>
+            <button type="button" class="btn-ghost" id="cas-rec-retry" hidden data-i18n="cas.retry">再試一次</button>
+          </div>
+        </div>
+
+        <div id="cas-panel-upload" role="tabpanel" aria-labelledby="cas-tab-upload" hidden>
+          <h2 id="cas-upload-title" tabindex="-1" data-i18n="cas.tab.upload">上載音檔</h2>
+          <p class="cas-note" data-i18n="cas.upload.hint">可選 webm、mp3、mp4、m4a、wav 或 aac。送出前檔案只留在這個分頁。</p>
+          <label class="btn-ghost cas-file-label">
+            <span data-i18n="cas.upload.pick">選擇音檔</span>
+            <input id="cas-file" class="cas-file-input" type="file" accept=".webm,.mp3,.mp4,.m4a,.wav,.aac,audio/webm,audio/mpeg,audio/mp4,audio/wav,audio/x-m4a,audio/aac,audio/wave,audio/x-wav" />
+          </label>
+          <p class="form-error" id="cas-upload-error" hidden role="alert"></p>
+        </div>
+
+        <div id="cas-preview" hidden>
+          <p class="cas-preview-name"><strong id="cas-preview-name"></strong> <span id="cas-preview-format"></span></p>
+          <p id="cas-preview-meta"></p>
+          <p class="form-error" id="cas-preview-error" hidden role="alert"></p>
+          <p class="form-ok" id="cas-preview-ok" hidden role="status"></p>
+        </div>
+        <p class="cas-note" data-i18n="cas.capture.oneAtATime">一次只能整理一則音檔。</p>
+        <p class="form-error" id="cas-no-backend" hidden role="alert"></p>
+        <p class="form-error" id="cas-capture-error" hidden role="alert"></p>
+        <div class="cas-actions">
+          <button type="button" class="btn-enter" id="cas-start" disabled data-i18n="cas.startPrepare">開始整理</button>
+          <button type="button" class="btn-ghost" id="cas-retry-prepare" hidden data-i18n="cas.retry">再試一次</button>
+          <button type="button" class="btn-ghost" id="cas-rerecord" hidden data-i18n="cas.record.rerecord">重錄</button>
+          <button type="button" class="btn-ghost" id="cas-change" hidden data-i18n="cas.upload.change">更換檔案</button>
+          <button type="button" class="btn-ghost" id="cas-capture-back" data-i18n="cas.back">返回</button>
+        </div>
+      </section>
+
+      <section id="cas-processing" class="cas-screen" hidden>
+        <h2 id="cas-processing-title" tabindex="-1" data-i18n="cas.processing.title">正在整理</h2>
+        <ol class="cas-steps" id="cas-steps">
+          <li id="cas-step-upload" data-state="wait">
+            <span class="cas-step-name" data-i18n="cas.step.upload">上載音檔</span>
+            <span class="cas-step-state" id="cas-step-status-upload" data-i18n="cas.step.wait">等候</span>
+          </li>
+          <li id="cas-step-transcribe" data-state="wait">
+            <span class="cas-step-name" data-i18n="cas.step.transcribe">轉寫逐字稿</span>
+            <span class="cas-step-state" id="cas-step-status-transcribe" data-i18n="cas.step.wait">等候</span>
+          </li>
+          <li id="cas-step-summarise" data-state="wait">
+            <span class="cas-step-name" data-i18n="cas.step.summarise">整理摘要與思維導圖</span>
+            <span class="cas-step-state" id="cas-step-status-summarise" data-i18n="cas.step.wait">等候</span>
+          </li>
+        </ol>
+        <div class="cas-progress" id="cas-progress" role="progressbar" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" aria-live="polite">
+          <div class="cas-progress-fill" id="cas-progress-fill"></div>
+        </div>
+        <p data-i18n="cas.processing.stay">請不要關閉或重新整理這個分頁，否則會失去這次整理。</p>
+        <p id="cas-eta" hidden></p>
+        <p data-i18n="cas.processing.lock">正在整理這則音檔，完成前不能再送另一則。</p>
+        <p class="form-error" id="cas-processing-error" hidden role="alert"></p>
+        <div class="cas-actions">
+          <button type="button" class="btn-ghost" id="cas-cancel" data-i18n="cas.cancel">取消</button>
+        </div>
+      </section>
+
+      <section id="cas-result" class="cas-screen" hidden>
+        <div class="cas-result-head">
+          <h2 id="cas-result-title" tabindex="-1" data-i18n="cas.result.title">整理結果</h2>
+          <p class="cas-meta" id="cas-result-badges"></p>
+        </div>
+        <p class="cas-keep" data-i18n="cas.result.keepHint">結果只留在這個分頁。重新整理或關閉後會消失，請先複製或列印要保留的內容。這不是逐字紀錄的替代，請自行核對重要細節。</p>
+        <p class="form-error" id="cas-result-error" hidden role="alert"></p>
+
+        <section class="cas-block">
+          <div class="cas-block-head">
+            <h3 data-i18n="cas.result.summary">短摘要</h3>
+            <button type="button" class="btn-ghost cas-no-print" id="cas-copy-summary" data-i18n="cas.copy.summary">複製摘要</button>
+          </div>
+          <div id="cas-summary" class="cas-summary"></div>
+        </section>
+
+        <section class="cas-block">
+          <div class="cas-block-head">
+            <h3 data-i18n="cas.result.map">思維導圖</h3>
+            <button type="button" class="btn-ghost cas-no-print" id="cas-copy-map" data-i18n="cas.copy.map">複製導圖</button>
+          </div>
+          <div id="cas-map" class="cas-map"></div>
+        </section>
+
+        <details id="cas-transcript-details" class="cas-block cas-transcript-block">
+          <summary><span id="cas-transcript-toggle" data-i18n="cas.result.showTranscript">顯示逐字稿</span></summary>
+          <div class="cas-block-head">
+            <h3 data-i18n="cas.result.transcript">逐字稿</h3>
+            <button type="button" class="btn-ghost cas-no-print" id="cas-copy-transcript" data-i18n="cas.copy.transcript">複製逐字稿</button>
+          </div>
+          <pre id="cas-transcript" class="cas-transcript"></pre>
+        </details>
+
+        <section class="cas-block cas-ask" id="cas-ask">
+          <h3 data-i18n="cas.ask.title">向這份筆記提問</h3>
+          <p data-i18n="cas.ask.lead">回答只根據這次的逐字稿和摘要，不會搜尋互聯網，也不會參照其他檔案。</p>
+          <div id="cas-ask-log" class="cas-ask-log" aria-live="polite"></div>
+          <div class="cas-ask-compose">
+            <div id="cas-ask-presets" class="cas-presets"></div>
+            <p id="cas-ask-remaining" class="cas-ask-remaining"></p>
+            <p class="form-error" id="cas-ask-exhausted" hidden></p>
+            <p class="form-error" id="cas-ask-error" hidden role="alert"></p>
+            <div class="cas-ask-row">
+              <label class="cas-ask-label" for="cas-ask-input">
+                <span class="cas-sr" data-i18n="cas.ask.placeholder">輸入你想問的問題</span>
+                <textarea id="cas-ask-input" rows="2" data-i18n-placeholder="cas.ask.placeholder" placeholder="輸入你想問的問題"></textarea>
+              </label>
+              <button type="button" class="btn-enter" id="cas-ask-send" disabled data-i18n="cas.ask.send">提問</button>
+            </div>
+            <div class="cas-actions">
+              <button type="button" class="btn-ghost" id="cas-ask-retry" hidden data-i18n="cas.retry">再試一次</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="cas-actions cas-no-print">
+          <button type="button" class="btn-ghost" id="cas-print" data-i18n="cas.print">列印</button>
+          <button type="button" class="btn-ghost" id="cas-another" data-i18n="cas.another">整理另一則</button>
+          <button type="button" class="btn-enter" id="cas-retry-summary" hidden data-i18n="cas.retrySummary">再試摘要</button>
+          <a class="btn-ghost" href="index.html" data-i18n="cas.backApps">返回程式區</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p><strong data-i18n="brand.cn">李順華老師資源分享網頁</strong></p>
+  <p data-i18n="footer">李順華老師資源分享網頁 · 僅供校內預覽 · 連結待補</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0"></script>
+<script src="../js/i18n.js" defer></script>
+<script src="../js/main.js" defer></script>
+<script src="../js/supabase-config.js" defer></script>
+<script src="../js/site-auth.js" defer></script>
+<script src="../js/class-audio-summary-config.js" defer></script>
+<script src="../js/class-audio-summary.js" defer></script>
+</body>
+</html>
